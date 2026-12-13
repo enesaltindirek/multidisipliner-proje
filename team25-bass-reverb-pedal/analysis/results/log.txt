@@ -1,0 +1,25 @@
+2026-12-13 09:50  cable  T20/T30: 63 Hz 1.07/1.43 s  125 Hz 0.59/0.64 s  250 Hz 0.31/0.32 s  500 Hz 0.17/0.17 s  1000 Hz 0.17/0.11 s  2000 Hz 0.00/0.00 s
+2026-12-13 09:51  reference  levels: 31 Hz -29.63 dB  41 Hz -27.88 dB  55 Hz -26.57 dB  98 Hz -25.17 dB  520 Hz -24.49 dB
+2026-12-13 09:51  reference  THD+N at 100 Hz: 0.0449 %
+2026-12-13 19:44  lowdecay_min  T20/T30: 63 Hz 0.35/0.94 s  125 Hz 0.61/0.69 s  250 Hz 1.86/2.51 s  500 Hz 2.77/2.90 s  1000 Hz 3.02/3.01 s  2000 Hz 2.71/2.73 s
+2026-12-13 19:45  lowdecay_max  T20/T30: 63 Hz 3.19/3.23 s  125 Hz 3.38/3.37 s  250 Hz 3.07/3.16 s  500 Hz 3.00/3.13 s  1000 Hz 3.04/3.02 s  2000 Hz 2.71/2.74 s
+2026-12-13 19:49  dry_effect  levels: 31 Hz -28.75 dB  41 Hz -27.01 dB  55 Hz -25.70 dB  98 Hz -24.31 dB  520 Hz -23.62 dB  | re reference: +0.88 +0.87 +0.87 +0.86 +0.87  spread 0.01 dB
+2026-12-13 19:50  dry_effect  THD+N at 100 Hz: 0.0467 %
+2026-12-13 19:51  latency_effect  round trip: median 78.6 ms (min 78.6, max 78.6, 20 clicks)
+2026-12-13 19:54  footswitch  high-band events > floor + 10 dB: 1 (floor -97.5 dBFS)  [43 presses; the event is the tone start]
+2026-12-13 19:55  decay_min  T20/T30: 63 Hz 0.35/0.85 s  125 Hz 0.44/0.51 s  250 Hz 0.35/0.36 s  500 Hz 0.22/0.22 s  1000 Hz 0.22/0.18 s  2000 Hz 0.20/0.20 s
+2026-12-13 19:56  decay_max  T20/T30: 63 Hz 25.92/23.37 s  125 Hz 26.58/22.89 s  250 Hz 24.65/21.04 s  500 Hz 23.19/20.29 s  1000 Hz 20.79/18.79 s  2000 Hz 18.88/17.57 s
+2026-12-13 19:56  predelay_max  T20/T30: 63 Hz 3.19/3.23 s  125 Hz 3.38/3.37 s  250 Hz 3.06/3.16 s  500 Hz 3.00/3.13 s  1000 Hz 3.04/3.02 s  2000 Hz 2.71/2.74 s
+2026-12-13 19:57  damping_max  T20/T30: 63 Hz 3.19/3.25 s  125 Hz 3.39/3.38 s  250 Hz 3.07/3.15 s  500 Hz 3.01/3.08 s  1000 Hz 2.92/2.91 s  2000 Hz 2.23/2.29 s
+2026-12-13 19:58  modulation_max  T20/T30: 63 Hz 3.30/3.33 s  125 Hz 3.51/3.43 s  250 Hz 3.24/3.25 s  500 Hz 3.12/3.12 s  1000 Hz 2.92/2.97 s  2000 Hz 2.65/2.68 s
+2026-12-13 19:58  range_100_4k  T20/T30: 63 Hz 3.23/3.87 s  125 Hz 3.36/3.40 s  250 Hz 3.07/3.16 s  500 Hz 3.00/3.12 s  1000 Hz 3.05/3.03 s  2000 Hz 2.73/2.75 s
+2026-12-13 20:00  type_studio  T20/T30: 63 Hz 3.33/3.40 s  125 Hz 3.41/3.48 s  250 Hz 3.19/3.31 s  500 Hz 3.12/3.19 s  1000 Hz 3.05/3.05 s  2000 Hz 2.76/2.75 s
+2026-12-13 20:01  type_hall  T20/T30: 63 Hz 3.19/3.23 s  125 Hz 3.38/3.37 s  250 Hz 3.07/3.16 s  500 Hz 3.00/3.13 s  1000 Hz 3.04/3.02 s  2000 Hz 2.71/2.74 s
+2026-12-13 20:01  type_cathedral  T20/T30: 63 Hz 3.37/3.35 s  125 Hz 3.20/3.29 s  250 Hz 3.19/3.27 s  500 Hz 3.09/3.10 s  1000 Hz 3.03/3.02 s  2000 Hz 2.74/2.75 s
+2026-12-13 20:03  dry_bypass  levels: 31 Hz -28.75 dB  41 Hz -27.01 dB  55 Hz -25.70 dB  98 Hz -24.30 dB  520 Hz -23.61 dB  | re reference: +0.88 +0.87 +0.87 +0.87 +0.88  spread 0.01 dB
+2026-12-13 20:03  latency_bypass  round trip: median 68.6 ms (min 68.6, max 68.6, 20 clicks)
+2026-12-13 20:06  latency_cable  round trip: median 59.8 ms (min 59.8, max 59.8, 20 clicks)
+2026-12-13 20:08  latency_effect  round trip: median 78.6 ms (min 78.6, max 78.6, 20 clicks)
+2026-12-13 20:09  latency_bypass  round trip: median 78.6 ms (min 78.6, max 78.6, 20 clicks)
+note  interface round trip with a cable alone was 70.8 ms in the morning run and 59.8 ms in the evening run;
+note  pedal latency from runs in the same interface state: 78.6 - 70.8 = 7.8 ms, 68.6 - 59.8 = 8.8 ms
